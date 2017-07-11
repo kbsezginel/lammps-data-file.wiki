@@ -1,8 +1,8 @@
 # Lammps force field tests
-Tests are performed using Lammps files in supplementary information of Smit et al. and using lammps_interface Python library to generate Lammps files from cif files.
+Tests are performed using Lammps files in supplementary information of [Smit et al.] and using [lammps_interface] Python library to generate Lammps files from cif files.
 
 ## Charges
-Following charges are used in Smit et al.
+Following charges are used in [Smit et al.].
 
 |Atom Type|HKUST-1 (ddec)|HKUST-1 (qeq)|IRMOF-1 (ddec)|IRMOF-1 (qeq)|
 |:--------|:-------------|:------------|:-------------|:------------|
@@ -26,5 +26,6 @@ The charges for different carbon atoms were defined as follows:
 |C3       |      -0.02448|     -0.02435|      -0.01064|      0.02729|
  
 ----------------------------------------------------------------------------------
-
+[Smit et al.]: http://pubs.acs.org/doi/abs/10.1021/acs.jpclett.6b02532
+[lammps_interface]: https://github.com/peteboyd/lammps_interface
 [atom-types]: https://goo.gl/ZTSyVo
