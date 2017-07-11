@@ -41,11 +41,3 @@ Carbon charges:
  
 The carbon types are defined arbitrarily here, and I have not checked whether they correspond to the same type of carbon among different structures. They are likely to be same type just by looking at the charges.
 
-### IRMOF-1 Results
-| MOF     | no charge |  qeq  |
-|---------|:---------:|------:|
-| HKUST-1 |           |       |
-| IRMOF-1 |           |       |
-| IROF-10 |           |       |
-
-### HKUST-1 Results
