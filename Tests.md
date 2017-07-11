@@ -1,27 +1,9 @@
 # Lammps force field tests
-
-## Smit SI data files
-- HKUST-1
-  - no charge
-  - qeq
-  - ddec
-- IRMOF-1
-  - no charge
-  - qeq
-  - ddec
-- IRMOF-10
-  - no charge
-  - qeq
-  - ddec
-## Lammps data from cif using lammps_interface
-- HKUST-1
-  - 1 x 1 x 1
-  - 2 x 2 x 2
-- IRMOF-1
-  - 1 x 1 x 1
-  - 2 x 2 x 2
+Tests are performed using Lammps files in supplementary information of Smit et al. and using lammps_interface Python library to generate Lammps files from cif files.
 
 ## Charges
+Following charges are used in Smit et al.
+
 |Atom Type|HKUST-1 (ddec)|HKUST-1 (qeq)|IRMOF-1 (ddec)|IRMOF-1 (qeq)|
 |:--------|:-------------|:------------|:-------------|:------------|
 |C_R      |1:        mix |3:        mix|1:         mix|4:        mix|
@@ -31,13 +13,18 @@
 |O_3_f    |              |             |4:    -1.03367|2:   -0.23162|
 |Zn3f2    |              |             |5:     0.95676|1:    0.45797|
 
-Carbon charges:
+3 different carbon types were defined for both HKUST-1 and IRMOF-1 and 2 oxygen types were defined for IRMOF-1 as follows. Here *O1* refers to *O_3_f* and *O2* refers to *O_2* atom type in UFF4MOF. For carbon atoms same atom type (*C_R*) have been used, however, different charges were assigned.
+ 
+![alt_text][atom-types]
+
+The charges for different carbon atoms were defined as follows:
 
 |Atom Type|HKUST-1 (ddec)|HKUST-1 (qeq)|IRMOF-1 (ddec)|IRMOF-1 (qeq)|
 |:--------|:-------------|:------------|:-------------|:------------|
-|C1       |      -0.09685|     -0.13435|      -0.10308|     -0.14130|
-|C2       |       0.61036|      0.61648|       0.57679|      0.59404|
+|C1       |       0.61036|      0.61648|       0.57679|      0.59404|
+|C2       |      -0.09685|     -0.13435|      -0.10308|     -0.14130|
 |C3       |      -0.02448|     -0.02435|      -0.01064|      0.02729|
  
-The carbon types are defined arbitrarily here, and I have not checked whether they correspond to the same type of carbon among different structures. They are likely to be same type just by looking at the charges.
+----------------------------------------------------------------------------------
 
+[atom-types]: https://goo.gl/ZTSyVo
