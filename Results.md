@@ -23,6 +23,9 @@ Thermal flux have been calculate for three MOFs (HKUST-1, IRMOF-1, IRMOF-10) for
 ### 3x3x3
 ![alt_text][CuBTC-333-kt]
 
+### 4x4x4
+![alt_text][CuBTC-444-kt]
+
 
 ## IRMOF-1 Results
 
@@ -52,5 +55,6 @@ Thermal flux have been calculate for three MOFs (HKUST-1, IRMOF-1, IRMOF-10) for
 [CuBTC-111-kt]: https://goo.gl/CWTGe5
 [CuBTC-222-kt]: https://goo.gl/74ugoW
 [CuBTC-333-kt]: https://goo.gl/dQCzMJ
+[CuBTC-444-kt]: https://goo.gl/Z47cvw
 [IRMOF-1-kt]:   https://goo.gl/4Pmzpg
 [IRMOF-10-kt]:  https://goo.gl/htPtu8
